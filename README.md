@@ -91,6 +91,7 @@ npm install
 ```
  Estructura del proyecto
 
+```
 ES4_Coleccion_Numismatica_TiareCornejo
 │
 ├── public
@@ -107,6 +108,7 @@ ES4_Coleccion_Numismatica_TiareCornejo
 ├── vite.config.js
 ├── index.html
 └── README.md
+```
 
 Autor
 Tiare Cornejo
