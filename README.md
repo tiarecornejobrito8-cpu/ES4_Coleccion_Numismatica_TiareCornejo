@@ -1,28 +1,28 @@
-# 🪙 ES4 - Colección Numismática
+ 🪙 ES4 - Colección Numismática
 
-## Programación Front End
+ Evaluación Sumativa 4 - Programación Front End
 
-**Estudiante:** Tiare Cornejo
+Estudiante: Tiare Cornejo
 
 ---
 
-## Descripción
+# Descripción
 
-Aplicación desarrollada en React para administrar una colección numismática.
+Este proyecto corresponde a una aplicación desarrollada en **React** para administrar una colección numismática.
 
-Permite:
+La aplicación permite gestionar monedas y billetes mediante un CRUD (Crear, Leer, Actualizar y Eliminar), además de incorporar búsqueda, paginación y almacenamiento local utilizando LocalStorage.
+
+Funcionalidades
 
 - Registrar monedas y billetes.
-- Editar registros.
+- Editar registros existentes.
 - Eliminar registros.
-- Buscar piezas por nombre.
-- Buscar piezas por país de origen.
-- Guardar la información utilizando LocalStorage.
-- Mostrar los registros mediante paginación.
+- Buscar por nombre de la pieza.
+- Buscar por país de origen.
+- Paginación de registros.
+- Persistencia de información mediante LocalStorage.
 
----
-
-## Tecnologías utilizadas
+ Tecnologías utilizadas
 
 - React
 - Vite
@@ -34,51 +34,82 @@ Permite:
 - React Paginate
 - uuid4
 
----
+ Requisitos
 
-## Instalación
+Para ejecutar el proyecto se requiere tener instalado:
 
-Clonar el repositorio:
+- Node.js (versión 18 o superior recomendada)
+- npm
+
+Instalación
+
+ 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/ES4_Coleccion_Numismatica_TiareCornejo.git
+git clone https://github.com/tiarecornejobrito8-cpu/ES4_Coleccion_Numismatica_TiareCornejo.git
 ```
 
-Entrar al proyecto:
+ 2. Entrar al proyecto
 
 ```bash
 cd ES4_Coleccion_Numismatica_TiareCornejo
 ```
-
-Instalar dependencias:
+ 3. Instalar las dependencias
 
 ```bash
 npm install
 ```
-
-Ejecutar la aplicación:
+ 4. Ejecutar el proyecto
 
 ```bash
 npm run dev
 ```
+ 5. Abrir en el navegador
 
----
+Generalmente Vite abrirá automáticamente el proyecto.
 
-## Funcionalidades
+Si no ocurre, abrir:
 
-- Registro de monedas y billetes.
-- Edición de registros.
-- Eliminación de registros.
-- Búsqueda por nombre.
-- Búsqueda por país.
-- Persistencia mediante LocalStorage.
-- Paginación de resultados.
+```
+http://localhost:5173
+```
+ Dependencias
 
----
+El proyecto utiliza las siguientes librerías:
 
-## Autor
+- React
+- React DOM
+- Bootstrap
+- Bootstrap Icons
+- React Paginate
+- uuid4
 
-**Tiare Cornejo**
+Todas ellas se instalarán automáticamente mediante:
+
+```bash
+npm install
+```
+ Estructura del proyecto
+
+ES4_Coleccion_Numismatica_TiareCornejo
+│
+├── public
+├── src
+│   ├── components
+│   │   ├── coleccionList.jsx
+│   │   ├── coleccionItem.jsx
+│   │   ├── search.jsx
+│   │   └── pagination.jsx
+│   └── main.jsx
+│
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── index.html
+└── README.md
+
+Autor
+Tiare Cornejo
 
 Ingeniería en Informática
 
